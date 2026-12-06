@@ -5,7 +5,7 @@ const WeddingLanguage = (() => {
   const messages = {
     ceremonyDate: ["12.12.2026", "12 Dec 2026", "2026년 12월 12일"],
     receptionDate: ["20.12.2026", "20 Dec 2026", "2026년 12월 20일"],
-    invitation: ["Gia đình nhà gái trân trọng kính mời", "An invitation from the bride’s parents", "신부 부모님이 초대합니다"],
+    invitation: ["Gia đình Ngọc Ký & Hồng Vui kính mời", "An invitation from Ngọc Ký & Hồng Vui", "Ngọc Ký와 Hồng Vui가 초대합니다"],
     open: ["Mở thiệp cưới","Open invitation","청첩장 열기"],
     closeInvite: ["Đóng thiệp","Close invitation","청첩장 닫기"],
     days: ["ngày","days","일"],
@@ -16,8 +16,8 @@ const WeddingLanguage = (() => {
     bride: ["Cô dâu","Bride","신부"],
     korea: ["Hàn Quốc","South Korea","대한민국"],
     vietnam: ["Việt Nam","Vietnam","베트남"],
-    quote: ["Vợ chồng chúng tôi, Nhữ Ngọc Ký và Đinh Thị Vui, trân trọng kính mời quý vị đến chung vui trong ngày thành hôn của con gái chúng tôi, Nhữ Thị Trà My, cùng Lee Ju Won.", "We, Nhữ Ngọc Ký and Đinh Thị Vui, warmly invite you to celebrate the marriage of our daughter, Nhữ Thị Trà My, to Lee Ju Won.", "저희 Nhữ Ngọc Ký와 Đinh Thị Vui는 딸 Nhữ Thị Trà My와 사위 Lee Ju Won의 결혼식에 여러분을 정중히 초대합니다."],
-    invite: ["Kính mời quý vị đến chung vui cùng hai gia đình", "Please join our two families in celebration", "오셔서 양가의 기쁨을 함께 나누어 주시기 바랍니다"],
+    quote: ["Nhân ngày vui của hai con Trà My và Ju Won, gia đình Ngọc Ký & Hồng Vui trân trọng kính mời các anh chị em trong Đội văn nghệ thôn Đỗ Mỹ đến dự lễ thành hôn và chung vui cùng gia đình. Kính mời anh chị em có mặt lúc 10 giờ 30, thứ Bảy, ngày 12 tháng 12 năm 2026 (tức mùng 4 tháng 11 âm lịch), tại Nhà văn hóa thôn Tiên Kiều.", "To celebrate the marriage of our daughter Trà My and Ju Won, we, Ngọc Ký and Hồng Vui, warmly invite the members of the Đỗ Mỹ village performing arts group to join our family. We look forward to welcoming you at 10:30 a.m. on Saturday, 12 December 2026 (the 4th day of the 11th lunar month), at the Tiên Kiều Village Community Hall.", "저희 Ngọc Ký와 Hồng Vui는 딸 Trà My와 사위 Ju Won의 결혼식에 Đỗ Mỹ 마을 예술단 여러분을 정중히 초대합니다. 2026년 12월 12일 토요일(음력 11월 4일) 오전 10시 30분, Tiên Kiều 마을회관에서 반갑게 맞이하겠습니다."],
+    invite: ["Rất mong được đón anh chị em đến chung vui cùng hai gia đình.", "Both families look forward to celebrating with you.", "두 가족의 기쁜 날, 여러분을 반갑게 맞이하겠습니다."],
     groomFamily: ["NHÀ TRAI","Groom’s family","신랑 측"],
     brideFamily: ["NHÀ GÁI","Bride’s family","신부 측"],
     groomDad: ["Bố: Oh Hyung Jun","Father: Oh Hyung Jun","아버지: Oh Hyung Jun"],
@@ -26,7 +26,7 @@ const WeddingLanguage = (() => {
     brideMom: ["Mẹ: Đinh Thị Vui","Mother: Đinh Thị Vui","어머니: Đinh Thị Vui"],
     ceremony: ["LỄ THÀNH HÔN","Wedding ceremony","결혼식"],
     ceremonyTime: ["THỨ BẢY · ĐÓN KHÁCH 10:30 · LÀM LỄ 11:00","Saturday · Guests arrive at 10:30 AM · Ceremony at 11:00 AM","토요일 오전 10시 30분 하객 맞이 · 오전 11시 예식"],
-    venue1: ["Nhà văn hóa thôn Tiền Kiều","Tiền Kiều Village Community Hall","Tiền Kiều 마을 회관"],
+    venue1: ["Nhà văn hóa thôn Tiên Kiều", "Tiên Kiều Village Community Hall", "Tiên Kiều 마을회관"],
     address1: ["Xã Bãi Sậy, Huyện Ân Thi, Tỉnh Hưng Yên","Bãi Sậy Commune, Ân Thi District, Hưng Yên Province","Hưng Yên성 Ân Thi현 Bãi Sậy면"],
     map: ["XEM CHỈ ĐƯỜNG","Get directions","오시는 길"],
     reception: ["LỄ BÁO HỶ","Wedding celebration","결혼 축하연"],
@@ -37,7 +37,7 @@ const WeddingLanguage = (() => {
     storyText: ["Từ Hàn Quốc và Việt Nam, Ju Won và Trà My đã tìm thấy nhau. Nay hai con nên duyên vợ chồng, chúng tôi mừng vì có thêm một người con và hai gia đình thêm gắn bó.", "Ju Won and Trà My found each other across South Korea and Vietnam. As they marry, we are delighted to welcome a son-in-law and see our two families grow closer.", "한국과 베트남에서 자란 두 사람이 만나 부부가 됩니다. 소중한 사위를 맞이하고 두 가족이 한 식구가 되어 참 기쁩니다."],
     calendarIntro: ["NGÀY VUI CỦA HAI GIA ĐÌNH", "Dates for our family celebrations", "양가의 기쁜 날"],
     album: ["Album ảnh cưới","Wedding album","웨딩 앨범"],
-    thanksText: ["Sự hiện diện của quý vị là niềm vui và vinh hạnh của gia đình chúng tôi. Vợ chồng chúng tôi xin chân thành cảm ơn quý vị đã dành tình cảm cho hai con.", "It is an honour to welcome you on this special occasion. Thank you for the love and kindness you have shown our daughter and son-in-law.", "두 사람의 앞날을 축복해 주시는 귀한 발걸음에 감사드립니다. 딸과 사위에게 보내 주신 따뜻한 마음을 소중히 간직하겠습니다."],
+    thanksText: ["Cảm ơn anh chị em trong Đội văn nghệ thôn Đỗ Mỹ đã dành tình cảm cho hai con. Được đón anh chị em trong ngày vui này là niềm hạnh phúc của gia đình chúng tôi.", "To everyone in the Đỗ Mỹ village performing arts group, thank you for the love you have shown our daughter and son-in-law. It is a joy to welcome you on their wedding day.", "두 사람에게 따뜻한 마음을 보내 주신 Đỗ Mỹ 마을 예술단 여러분께 감사드립니다. 이 기쁜 날에 여러분을 모시게 되어 행복합니다."],
     gifts: ["Quà Tặng Mừng Cưới","Wedding gifts","축의금 안내"],
     giftDesc: ["Gia đình xin nhận tiền mừng cho hai con qua tài khoản của cô dâu Trà My.", "Wedding gifts for the couple may be sent to our daughter Trà My’s account below.", "두 사람에게 보내실 축의금은 아래 신부 Trà My의 계좌로 받습니다."],
     giftQr: ["Mã VietQR tài khoản cô dâu tại Techcombank","VietQR code for the bride’s Techcombank account","신부의 테크콤은행 계좌로 송금하는 VietQR 코드"],
@@ -95,7 +95,7 @@ const WeddingLanguage = (() => {
     language = next;
     document.documentElement.lang = next;
     document.title = text("pageTitle");
-    document.querySelector('meta[name="description"]').content = text("pageTitle");
+    document.querySelector('meta[name="description"]').content = text("quote");
     document.querySelectorAll("[data-i18n]").forEach(el => {
       el.textContent = text(el.dataset.i18n, params.get(el));
     });
