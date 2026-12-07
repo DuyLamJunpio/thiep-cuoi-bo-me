@@ -69,7 +69,7 @@ const WeddingLanguage = (() => {
     close: ["Đóng","Close","닫기"],
     prev: ["Ảnh trước","Previous photo","이전 사진"],
     next: ["Ảnh tiếp theo","Next photo","다음 사진"],
-    pageTitle: ["GĐ nhà gái Ngọc Ký & Hồng Vui kính mời anh, chị, em đội Văn nghệ thôn Đỗ Mỹ tới dự", "Ngọc Ký and Hồng Vui invite the Đỗ Mỹ village performing arts group to celebrate with their family", "신부 부모 Ngọc Ký와 Hồng Vui가 Đỗ Mỹ 마을 예술단 여러분을 초대합니다"],
+    pageTitle: ["GĐ nhà gái Ngọc Ký & Hồng Vui kính mời anh, chị, em đội Văn nghệ thôn Đỗ Mỹ tới dự lễ thành hôn của hai con chúng tôi", "Ngọc Ký and Hồng Vui invite the Đỗ Mỹ village performing arts group to celebrate the wedding of their children", "신부 부모 Ngọc Ký와 Hồng Vui가 Đỗ Mỹ 마을 예술단 여러분을 두 자녀의 결혼식에 초대합니다"],
     albumPhoto1: ["Ảnh cưới album 1","Wedding photo 1","웨딩 사진 1"],
     storyPhoto1: ["Khoảnh khắc bên nhau 1","A moment together 1","함께한 순간 1"],
     albumPhoto2: ["Ảnh cưới album 2","Wedding photo 2","웨딩 사진 2"],
