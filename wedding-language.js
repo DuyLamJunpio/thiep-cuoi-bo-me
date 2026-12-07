@@ -69,7 +69,7 @@ const WeddingLanguage = (() => {
     close: ["Đóng","Close","닫기"],
     prev: ["Ảnh trước","Previous photo","이전 사진"],
     next: ["Ảnh tiếp theo","Next photo","다음 사진"],
-    pageTitle: ["Gia đình nhà gái kính mời dự lễ cưới Ju Won & Trà My – 12.12.2026", "An invitation from the bride’s parents · Ju Won & Trà My – 12 Dec 2026", "신부 부모님의 초대 · Ju Won & Trà My – 2026년 12월 12일"],
+    pageTitle: ["GĐ nhà gái Ngọc Ký & Hồng Vui kính mời anh, chị, em đội Văn nghệ thôn Đỗ Mỹ tới dự", "Ngọc Ký and Hồng Vui invite the Đỗ Mỹ village performing arts group to celebrate with their family", "신부 부모 Ngọc Ký와 Hồng Vui가 Đỗ Mỹ 마을 예술단 여러분을 초대합니다"],
     albumPhoto1: ["Ảnh cưới album 1","Wedding photo 1","웨딩 사진 1"],
     storyPhoto1: ["Khoảnh khắc bên nhau 1","A moment together 1","함께한 순간 1"],
     albumPhoto2: ["Ảnh cưới album 2","Wedding photo 2","웨딩 사진 2"],
