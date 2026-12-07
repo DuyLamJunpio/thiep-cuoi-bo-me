@@ -69,6 +69,7 @@ const WeddingLanguage = (() => {
     close: ["Đóng","Close","닫기"],
     prev: ["Ảnh trước","Previous photo","이전 사진"],
     next: ["Ảnh tiếp theo","Next photo","다음 사진"],
+    pageDescription: ["Lễ thành hôn của hai con chúng tôi", "Our children’s wedding ceremony", "저희 두 자녀의 결혼식"],
     pageTitle: ["GĐ nhà gái Ngọc Ký & Hồng Vui kính mời anh, chị, em đội Văn nghệ thôn Đỗ Mỹ tới dự lễ thành hôn của hai con chúng tôi", "Ngọc Ký and Hồng Vui invite the Đỗ Mỹ village performing arts group to celebrate the wedding of their children", "신부 부모 Ngọc Ký와 Hồng Vui가 Đỗ Mỹ 마을 예술단 여러분을 두 자녀의 결혼식에 초대합니다"],
     albumPhoto1: ["Ảnh cưới album 1","Wedding photo 1","웨딩 사진 1"],
     storyPhoto1: ["Khoảnh khắc bên nhau 1","A moment together 1","함께한 순간 1"],
@@ -95,7 +96,7 @@ const WeddingLanguage = (() => {
     language = next;
     document.documentElement.lang = next;
     document.title = text("pageTitle");
-    document.querySelector('meta[name="description"]').content = text("quote");
+    document.querySelector('meta[name="description"]').content = text("pageDescription");
     document.querySelectorAll("[data-i18n]").forEach(el => {
       el.textContent = text(el.dataset.i18n, params.get(el));
     });
