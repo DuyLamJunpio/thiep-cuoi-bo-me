@@ -69,7 +69,7 @@ const WeddingLanguage = (() => {
     close: ["Đóng","Close","닫기"],
     prev: ["Ảnh trước","Previous photo","이전 사진"],
     next: ["Ảnh tiếp theo","Next photo","다음 사진"],
-    pageDescription: ["Lễ thành hôn của hai con chúng tôi", "Our children’s wedding ceremony", "저희 두 자녀의 결혼식"],
+    pageDescription: ["Lễ thành hôn của hai con chúng tôi diễn ra lúc 11 giờ, thứ Bảy 12/12/2026, tại Nhà văn hóa thôn Tiên Kiều. Gia đình đón khách từ 10 giờ 30.", "Our children’s wedding ceremony takes place at 11 a.m. on Saturday, 12 December 2026, at the Tiên Kiều Village Community Hall. Our family will welcome guests from 10:30 a.m.", "저희 두 자녀의 결혼식은 2026년 12월 12일 토요일 오전 11시 Tiên Kiều 마을회관에서 열립니다. 오전 10시 30분부터 하객 여러분을 맞이합니다."],
     pageTitle: ["GĐ nhà gái Ngọc Ký & Hồng Vui kính mời anh, chị, em đội Văn nghệ thôn Đỗ Mỹ tới dự lễ thành hôn của hai con chúng tôi", "Ngọc Ký and Hồng Vui invite the Đỗ Mỹ village performing arts group to celebrate the wedding of their children", "신부 부모 Ngọc Ký와 Hồng Vui가 Đỗ Mỹ 마을 예술단 여러분을 두 자녀의 결혼식에 초대합니다"],
     albumPhoto1: ["Ảnh cưới album 1","Wedding photo 1","웨딩 사진 1"],
     storyPhoto1: ["Khoảnh khắc bên nhau 1","A moment together 1","함께한 순간 1"],
